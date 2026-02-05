@@ -1,0 +1,41 @@
+\documentclass[a4paper,12pt,oneside]{book}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage[spanish]{babel}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage[x11names]{xcolor}
+\definecolor{IKB}{RGB}{0,47,200}
+\usepackage[
+    a4paper,
+    inner=2.0cm,
+    outer=2.0cm,
+    top=2cm,
+    bottom=2cm,
+    bindingoffset=0.8cm
+]{geometry}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+\author{Compilado por: José León Martínez}
+\title{Introducción al Análisis Matemático de una Variable.\par 
+Listado de Teoremas y Definiciones\par 
+Robert G. Bartle \& Donald R. Sherbert\par}
+\date{29 de noviembre de 2025}
+
+\frontmatter
+\maketitle
+\tableofcontents
+
+\mainmatter
+\include{./TeX_files/chapter01}
+\include{./TeX_files/chapter02}
+
+\backmatter
+% bibliography, glossary and index would go here.
+
+\end{document}
